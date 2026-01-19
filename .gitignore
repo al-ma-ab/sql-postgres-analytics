@@ -1,0 +1,15 @@
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/
+
+# Local env
+.env
+.env.*
+
+# Data (se quiser versionar, remova estas linhas)
+data/*.csv
+data/*.parquet
+
+# Logs
+*.log
